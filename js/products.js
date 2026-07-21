@@ -5,29 +5,31 @@
 const searchInput = document.getElementById("searchInput");
 const productCards = document.querySelectorAll(".product-card");
 
-searchInput.addEventListener("keyup", () => {
+if (searchInput) {
 
-    const value = searchInput.value.toLowerCase();
+    searchInput.addEventListener("keyup", () => {
 
-    productCards.forEach(card => {
+        const value = searchInput.value.toLowerCase();
 
-        const title = card.querySelector("h3").textContent.toLowerCase();
+        productCards.forEach(card => {
 
-        if(title.includes(value)){
+            const title = card.querySelector("h3").textContent.toLowerCase();
 
-            card.style.display = "block";
+            if (title.includes(value)) {
 
-        }
+                card.style.display = "block";
 
-        else{
+            } else {
 
-            card.style.display = "none";
+                card.style.display = "none";
 
-        }
+            }
+
+        });
 
     });
 
-});
+}
 
 
 // ======================================
@@ -36,11 +38,11 @@ searchInput.addEventListener("keyup", () => {
 
 const filterButtons = document.querySelectorAll(".filter-btn");
 
-filterButtons.forEach(button=>{
+filterButtons.forEach(button => {
 
-    button.addEventListener("click",()=>{
+    button.addEventListener("click", () => {
 
-        filterButtons.forEach(btn=>{
+        filterButtons.forEach(btn => {
 
             btn.classList.remove("active");
 
@@ -50,27 +52,19 @@ filterButtons.forEach(button=>{
 
         const category = button.dataset.filter;
 
-        productCards.forEach(card=>{
+        productCards.forEach(card => {
 
-            if(category==="all"){
+            if (category === "all") {
 
-                card.style.display="block";
+                card.style.display = "block";
 
-            }
+            } else if (card.dataset.category === category) {
 
-            else{
+                card.style.display = "block";
 
-                if(card.dataset.category===category){
+            } else {
 
-                    card.style.display="block";
-
-                }
-
-                else{
-
-                    card.style.display="none";
-
-                }
+                card.style.display = "none";
 
             }
 
@@ -85,81 +79,25 @@ filterButtons.forEach(button=>{
 // WISHLIST
 // ======================================
 
-const hearts=document.querySelectorAll(".wishlist");
+const hearts = document.querySelectorAll(".wishlist");
 
-hearts.forEach(heart=>{
+hearts.forEach(heart => {
 
-    heart.addEventListener("click",()=>{
+    heart.addEventListener("click", () => {
 
-        if(heart.classList.contains("liked")){
+        if (heart.classList.contains("liked")) {
 
             heart.classList.remove("liked");
 
-            heart.innerHTML="♡";
+            heart.innerHTML = "♡";
 
-        }
-
-        else{
+        } else {
 
             heart.classList.add("liked");
 
-            heart.innerHTML="♥";
+            heart.innerHTML = "♥";
 
         }
-
-    });
-
-});
-
-
-// ======================================
-// ADD TO CART
-// ======================================
-
-let cart=0;
-
-const cartCount=document.querySelector(".cart-btn span");
-
-const cartButtons=document.querySelectorAll(".product-card button");
-
-cartButtons.forEach(button=>{
-
-    button.addEventListener("click",()=>{
-
-        cart++;
-
-        cartCount.innerHTML=cart;
-
-        button.innerHTML="Added ✓";
-
-        button.style.background="#1f6f43";
-
-        setTimeout(()=>{
-
-            button.innerHTML="Add to Cart";
-
-            button.style.background="#2E8B57";
-
-        },1000);
-
-    });
-
-});
-
-
-// ======================================
-// VIEW DETAILS
-// ======================================
-
-const details=document.querySelectorAll(".card-buttons a");
-
-details.forEach(link=>{
-
-    link.addEventListener("click",(e)=>{
-
-        e.preventDefault();
-
-        window.location.href="product.html";
 
     });
 

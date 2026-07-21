@@ -325,6 +325,8 @@
 
     margin:0;
 
+    width:auto;
+
 }
 
 .card-buttons a{
@@ -356,6 +358,24 @@
     background:#2E8B57;
 
     color:white;
+
+}
+
+.card-buttons .product-cart-stepper{
+
+    width:auto;
+    margin:0;
+
+}
+
+.card-buttons .product-cart-stepper button{
+
+    width:40px;
+    min-width:40px;
+    height:40px;
+    margin:0;
+    padding:0;
+    border-radius:50%;
 
 }
 

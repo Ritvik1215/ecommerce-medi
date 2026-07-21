@@ -35,6 +35,8 @@
 
         <a href="contact.html">Contact</a>
 
+        <a href="faq.html">FAQ</a>
+
     </nav>
 
     <div class="header-icons">
@@ -88,7 +90,7 @@
     <div class="main-image">
 
         <img id="mainProductImage"
-        src="images/products/product1.webp"
+        src="image/p1.jpg"
         alt="Pain Relief Oil">
 
     </div>
@@ -96,19 +98,19 @@
     <div class="thumbnail-gallery">
 
         <img class="thumb active-thumb"
-        src="images/products/product1.webp"
+        src="image/p1.jpg"
         alt="">
 
         <img class="thumb"
-        src="images/products/product2.webp"
+        data-empty="true"
         alt="">
 
         <img class="thumb"
-        src="images/products/product3.webp"
+        data-empty="true"
         alt="">
 
         <img class="thumb"
-        src="images/products/product4.webp"
+        data-empty="true"
         alt="">
 
     </div>
@@ -185,41 +187,16 @@
 
     </div>
 
-    <div class="quantity-box">
-
-        <label>
-
-            Quantity
-
-        </label>
-
-        <div class="quantity">
-
-            <button id="minusBtn">
-
-                -
-
-            </button>
-
-            <input
-            type="text"
-            id="quantity"
-            value="1"
-            readonly>
-
-            <button id="plusBtn">
-
-                +
-
-            </button>
-
-        </div>
-
-    </div>
-
     <div class="product-buttons">
 
-        <button class="buy-btn">
+        <button
+            type="button"
+            class="buy-btn"
+            data-add-to-cart
+            data-product-id="pain-relief-oil"
+            data-product-name="Herbal Pain Relief Oil"
+            data-product-price="299"
+            data-product-image="image/p1.jpg">
 
             <i class="fa-solid fa-cart-shopping"></i>
 
@@ -528,7 +505,7 @@
 
         <div class="product-card">
 
-            <img src="images/products/product2.webp" alt="">
+            <img src="image/p2.jpg" alt="">
 
             <span class="badge">Best Seller</span>
 
@@ -547,7 +524,7 @@
 
         <div class="product-card">
 
-            <img src="images/products/product3.webp" alt="">
+            <img src="image/p3.jpg" alt="">
 
             <span class="badge sale">20% OFF</span>
 
@@ -566,7 +543,7 @@
 
         <div class="product-card">
 
-            <img src="images/products/product4.webp" alt="">
+            <img src="image/p4.jpg" alt="">
 
             <span class="badge">Popular</span>
 
@@ -585,7 +562,7 @@
 
         <div class="product-card">
 
-            <img src="images/products/product5.webp" alt="">
+            <img src="image/p5.jpg" alt="">
 
             <span class="badge">New</span>
 
@@ -715,6 +692,8 @@
 
 
 <script src="js/main.js"></script>
+
+<script src="js/cart.js"></script>
 
 </body>
 

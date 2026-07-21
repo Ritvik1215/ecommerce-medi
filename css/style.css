@@ -562,6 +562,98 @@ section{
 
 }
 
+.product-card button.added,
+.buy-btn.added{
+
+    background:var(--primary-dark);
+
+}
+
+.product-card button.in-cart,
+.buy-btn.in-cart{
+
+    background:#c0392b;
+
+}
+
+.product-card button.in-cart:hover,
+.buy-btn.in-cart:hover{
+
+    background:#a93226;
+
+}
+
+.product-cart-stepper{
+
+    display:none;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    flex:1;
+    padding:6px;
+    background:#f8fff9;
+    border:1px solid #d8eadf;
+    border-radius:40px;
+
+}
+
+.product-cart-stepper.is-visible{
+
+    display:flex;
+
+}
+
+.product-card .product-cart-stepper{
+
+    width:calc(100% - 40px);
+    margin:0 20px 25px;
+
+}
+
+.product-buttons .product-cart-stepper{
+
+    min-height:56px;
+    border-radius:12px;
+
+}
+
+.product-cart-stepper button{
+
+    width:40px;
+    min-width:40px;
+    height:40px;
+    margin:0;
+    padding:0;
+    border:none;
+    border-radius:50%;
+    background:var(--primary);
+    color:#fff;
+    cursor:pointer;
+    font-size:20px;
+    font-weight:700;
+
+}
+
+.product-cart-stepper span{
+
+    min-width:32px;
+    text-align:center;
+    color:var(--primary-dark);
+    font-weight:700;
+    font-size:17px;
+
+}
+
+.products .product-card .details-btn{
+
+    display:block;
+    width:calc(100% - 40px);
+    margin:0 20px 25px;
+    text-align:center;
+    border-radius:40px;
+
+}
+
 
 /* ======================================================
    WHY CHOOSE US
@@ -1101,6 +1193,15 @@ section{
     transition:.3s;
 }
 
+.thumbnail-gallery img[data-empty="true"]{
+    background:#f4f4f4;
+    cursor:default;
+}
+
+.thumbnail-gallery img[data-empty="true"]:hover{
+    border-color:transparent;
+}
+
 .thumbnail-gallery img:hover,
 .active-thumb{
     border-color:var(--primary);
@@ -1287,8 +1388,16 @@ section{
 
 .tab-content{
     max-width:1200px;
-    margin:auto;
-    padding:40px 20px;
+    margin:0 auto 30px;
+    padding:32px;
+    background:#fff;
+    border:1px solid #eee;
+    border-radius:18px;
+    box-shadow:0 6px 20px rgba(0,0,0,.06);
+}
+
+.tab-content:not(.active-tab){
+    display:none;
 }
 
 .tab-content h2{
@@ -1415,7 +1524,6 @@ section{
 }
 
 }
-```css id="faqcss01"
 /*======================================================
                     FAQ PAGE
 ======================================================*/
