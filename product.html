@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | MediCare</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <div class="logo">
+        MediCare
+    </div>
+
+    <nav class="navbar">
+
+        <a href="index.html">Home</a>
+
+        <a href="products.html">Products</a>
+
+        <a href="about.html">About</a>
+
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+    <div class="header-icons">
+
+        <button class="search-btn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <button class="cart-btn">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <span>0</span>
+
+        </button>
+
+        <button class="menu-btn">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- ================= BREADCRUMB ================= -->
+
+<section class="breadcrumb">
+
+    <a href="index.html">Home</a>
+
+    <i class="fa-solid fa-angle-right"></i>
+
+    <a href="products.html">Products</a>
+
+    <i class="fa-solid fa-angle-right"></i>
+
+    <span>Pain Relief Oil</span>
+
+</section>
+
+
+<!-- ================= PRODUCT DETAILS ================= -->
+
+<section class="product-details">
+
+<div class="product-left">
+
+    <div class="main-image">
+
+        <img id="mainProductImage"
+        src="images/products/product1.webp"
+        alt="Pain Relief Oil">
+
+    </div>
+
+    <div class="thumbnail-gallery">
+
+        <img class="thumb active-thumb"
+        src="images/products/product1.webp"
+        alt="">
+
+        <img class="thumb"
+        src="images/products/product2.webp"
+        alt="">
+
+        <img class="thumb"
+        src="images/products/product3.webp"
+        alt="">
+
+        <img class="thumb"
+        src="images/products/product4.webp"
+        alt="">
+
+    </div>
+
+</div>
+
+
+
+<div class="product-right">
+
+    <span class="product-category">
+
+        Pain Relief
+
+    </span>
+
+    <h1>
+
+        Herbal Pain Relief Oil
+
+    </h1>
+
+    <div class="rating-box">
+
+        <div class="stars">
+
+            ★★★★★
+
+        </div>
+
+        <span>
+
+            4.9 (286 Reviews)
+
+        </span>
+
+    </div>
+
+    <div class="price-box">
+
+        <span class="old-price">
+
+            ₹399
+
+        </span>
+
+        <span class="new-price">
+
+            ₹299
+
+        </span>
+
+        <span class="discount">
+
+            25% OFF
+
+        </span>
+
+    </div>
+
+    <p class="short-description">
+
+        Herbal Pain Relief Oil is specially formulated using Ayurvedic
+        ingredients to provide quick relief from muscle pain, joint pain,
+        neck pain, shoulder pain and back pain.
+
+    </p>
+
+    <div class="stock">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        In Stock
+
+    </div>
+
+    <div class="quantity-box">
+
+        <label>
+
+            Quantity
+
+        </label>
+
+        <div class="quantity">
+
+            <button id="minusBtn">
+
+                -
+
+            </button>
+
+            <input
+            type="text"
+            id="quantity"
+            value="1"
+            readonly>
+
+            <button id="plusBtn">
+
+                +
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="product-buttons">
+
+        <button class="buy-btn">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            Add To Cart
+
+        </button>
+
+        <button class="wishlist-btn">
+
+            <i class="fa-regular fa-heart"></i>
+
+        </button>
+
+    </div>
+
+    <div class="delivery-info">
+
+        <div>
+
+            <i class="fa-solid fa-truck-fast"></i>
+
+            Free Delivery above ₹499
+
+        </div>
+
+        <div>
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+            100% Genuine Product
+
+        </div>
+
+        <div>
+
+            <i class="fa-solid fa-rotate-left"></i>
+
+            Easy Return Policy
+
+        </div>
+
+        <div>
+
+            <i class="fa-solid fa-lock"></i>
+
+            Secure Payments
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+<!-- ================= DESCRIPTION ================= -->
+
+<section class="product-tabs">
+
+    <div class="tab-buttons">
+
+        <button class="tab-btn active" data-tab="description">
+            Description
+        </button>
+
+        <button class="tab-btn" data-tab="ingredients">
+            Ingredients
+        </button>
+
+        <button class="tab-btn" data-tab="benefits">
+            Benefits
+        </button>
+
+        <button class="tab-btn" data-tab="reviews">
+            Reviews
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= DESCRIPTION ================= -->
+
+<section id="description" class="tab-content active-tab">
+
+    <h2>Product Description</h2>
+
+    <p>
+
+        Herbal Pain Relief Oil is a premium Ayurvedic formulation designed
+        to provide fast and effective relief from muscle pain, joint
+        stiffness, neck pain, shoulder pain and back pain.
+
+    </p>
+
+    <p>
+
+        The carefully selected herbal ingredients penetrate deep into the
+        affected area, improving blood circulation and reducing inflammation
+        naturally without leaving a greasy feeling.
+
+    </p>
+
+</section>
+
+
+<!-- ================= INGREDIENTS ================= -->
+
+<section id="ingredients" class="tab-content">
+
+    <h2>Key Ingredients</h2>
+
+    <div class="ingredient-grid">
+
+        <div class="ingredient-card">
+
+            <h4>Ashwagandha</h4>
+
+            <p>Supports muscle recovery and reduces pain naturally.</p>
+
+        </div>
+
+        <div class="ingredient-card">
+
+            <h4>Camphor</h4>
+
+            <p>Provides cooling sensation and quick pain relief.</p>
+
+        </div>
+
+        <div class="ingredient-card">
+
+            <h4>Menthol</h4>
+
+            <p>Relaxes muscles and improves blood circulation.</p>
+
+        </div>
+
+        <div class="ingredient-card">
+
+            <h4>Eucalyptus Oil</h4>
+
+            <p>Helps reduce inflammation and stiffness.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= BENEFITS ================= -->
+
+<section id="benefits" class="tab-content">
+
+    <h2>Benefits</h2>
+
+    <div class="benefit-grid">
+
+        <div class="benefit-card">
+
+            <i class="fa-solid fa-check"></i>
+
+            <h4>Fast Pain Relief</h4>
+
+            <p>Works quickly on muscle and joint pain.</p>
+
+        </div>
+
+        <div class="benefit-card">
+
+            <i class="fa-solid fa-check"></i>
+
+            <h4>Natural Formula</h4>
+
+            <p>Made using Ayurvedic herbal ingredients.</p>
+
+        </div>
+
+        <div class="benefit-card">
+
+            <i class="fa-solid fa-check"></i>
+
+            <h4>Non Sticky</h4>
+
+            <p>Absorbs quickly without leaving residue.</p>
+
+        </div>
+
+        <div class="benefit-card">
+
+            <i class="fa-solid fa-check"></i>
+
+            <h4>Suitable Daily</h4>
+
+            <p>Safe for regular external application.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= HOW TO USE ================= -->
+
+<section class="how-to-use">
+
+    <h2>How To Use</h2>
+
+    <ol>
+
+        <li>Clean the affected area.</li>
+
+        <li>Apply a small amount of oil.</li>
+
+        <li>Massage gently for 3–5 minutes.</li>
+
+        <li>Use 2–3 times daily for best results.</li>
+
+    </ol>
+
+</section>
+
+
+<!-- ================= REVIEWS ================= -->
+
+<section id="reviews" class="tab-content">
+
+    <h2>Customer Reviews</h2>
+
+    <div class="review-container">
+
+        <div class="review-card">
+
+            <div class="review-top">
+
+                <strong>Rahul Sharma</strong>
+
+                <span>★★★★★</span>
+
+            </div>
+
+            <p>
+
+                Amazing product! My shoulder pain reduced within a few
+                days. Highly recommended.
+
+            </p>
+
+        </div>
+
+        <div class="review-card">
+
+            <div class="review-top">
+
+                <strong>Priya Singh</strong>
+
+                <span>★★★★★</span>
+
+            </div>
+
+            <p>
+
+                Pleasant herbal fragrance, absorbs quickly and provides
+                instant relief after long working hours.
+
+            </p>
+
+        </div>
+
+        <div class="review-card">
+
+            <div class="review-top">
+
+                <strong>Amit Verma</strong>
+
+                <span>★★★★☆</span>
+
+            </div>
+
+            <p>
+
+                Good quality product with fast delivery. Worth the price.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= RELATED PRODUCTS ================= -->
+
+<section class="related-products">
+
+    <div class="section-title">
+
+        <h2>Related Products</h2>
+
+        <p>You may also like these products</p>
+
+    </div>
+
+    <div class="related-grid">
+
+        <div class="product-card">
+
+            <img src="images/products/product2.webp" alt="">
+
+            <span class="badge">Best Seller</span>
+
+            <h3>Joint Relief Spray</h3>
+
+            <div class="rating">★★★★★</div>
+
+            <p>₹349</p>
+
+            <a href="product.html?id=2" class="details-btn">
+                View Details
+            </a>
+
+        </div>
+
+
+        <div class="product-card">
+
+            <img src="images/products/product3.webp" alt="">
+
+            <span class="badge sale">20% OFF</span>
+
+            <h3>Vitamin C Tablets</h3>
+
+            <div class="rating">★★★★☆</div>
+
+            <p>₹499</p>
+
+            <a href="product.html?id=3" class="details-btn">
+                View Details
+            </a>
+
+        </div>
+
+
+        <div class="product-card">
+
+            <img src="images/products/product4.webp" alt="">
+
+            <span class="badge">Popular</span>
+
+            <h3>Multivitamin Capsules</h3>
+
+            <div class="rating">★★★★★</div>
+
+            <p>₹699</p>
+
+            <a href="product.html?id=4" class="details-btn">
+                View Details
+            </a>
+
+        </div>
+
+
+        <div class="product-card">
+
+            <img src="images/products/product5.webp" alt="">
+
+            <span class="badge">New</span>
+
+            <h3>Herbal Immunity Booster</h3>
+
+            <div class="rating">★★★★★</div>
+
+            <p>₹399</p>
+
+            <a href="product.html?id=5" class="details-btn">
+                View Details
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="newsletter">
+
+    <h2>
+
+        Stay Updated
+
+    </h2>
+
+    <p>
+
+        Subscribe to receive healthcare tips, offers and product updates.
+
+    </p>
+
+    <input
+
+        type="email"
+
+        placeholder="Enter your email address">
+
+    <button>
+
+        Subscribe
+
+    </button>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div>
+
+            <h3>MediCare</h3>
+
+            <p>
+
+                Your trusted online destination for quality medicines,
+                healthcare essentials and wellness products.
+
+            </p>
+
+        </div>
+
+        <div>
+
+            <h4>Quick Links</h4>
+
+            <a href="index.html">Home</a><br>
+            <a href="products.html">Products</a><br>
+            <a href="about.html">About</a><br>
+            <a href="contact.html">Contact</a><br>
+            <a href="faq.html">FAQ</a>
+
+        </div>
+
+        <div>
+
+            <h4>Customer Support</h4>
+
+            <p>Email : support@medicare.com</p>
+
+            <p>Phone : +91 98765 43210</p>
+
+            <p>Mon - Sat : 9:00 AM - 8:00 PM</p>
+
+        </div>
+
+        <div>
+
+            <h4>Follow Us</h4>
+
+            <div class="social-icons">
+
+                <i class="fab fa-facebook-f"></i>
+
+                <i class="fab fa-instagram"></i>
+
+                <i class="fab fa-x-twitter"></i>
+
+                <i class="fab fa-linkedin-in"></i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+
+        © 2026 MediCare. All Rights Reserved.
+
+    </p>
+
+</footer>
+
+
+
+<script src="js/main.js"></script>
+
+</body>
+
+</html>

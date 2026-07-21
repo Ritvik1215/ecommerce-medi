@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MediCare | Products</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/products.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <div class="logo">
+
+        MediCare
+
+    </div>
+
+    <nav class="navbar">
+
+        <a href="index.html">Home</a>
+
+        <a href="products.html" class="active">Products</a>
+
+        <a href="#">About</a>
+
+        <a href="#">Contact</a>
+
+    </nav>
+
+    <div class="header-icons">
+
+        <button class="search-btn">🔍</button>
+
+        <button class="cart-btn">
+
+            🛒
+
+            <span>0</span>
+
+        </button>
+
+        <button class="menu-btn">
+
+            ☰
+
+        </button>
+
+    </div>
+
+</header>
+
+
+
+<!-- ================= PAGE TITLE ================= -->
+
+<section class="page-banner">
+
+    <h1>Our Products</h1>
+
+    <p>
+
+        Trusted medicines & healthcare essentials
+
+    </p>
+
+</section>
+
+
+
+<!-- ================= SEARCH ================= -->
+
+<section class="search-section">
+
+    <input
+
+        type="text"
+
+        id="searchInput"
+
+        placeholder="Search medicines...">
+
+</section>
+
+
+
+<!-- ================= CATEGORY FILTER ================= -->
+
+<section class="categories">
+
+    <button class="filter-btn active" data-filter="all">
+
+        All
+
+    </button>
+
+    <button class="filter-btn" data-filter="pain">
+
+        Pain Relief
+
+    </button>
+
+    <button class="filter-btn" data-filter="vitamin">
+
+        Vitamins
+
+    </button>
+
+    <button class="filter-btn" data-filter="herbal">
+
+        Herbal
+
+    </button>
+
+    <button class="filter-btn" data-filter="skin">
+
+        Skin Care
+
+    </button>
+
+</section>
+
+
+
+<!-- ================= PRODUCTS ================= -->
+
+<section class="products-page">
+
+<div class="products-grid">
+
+
+
+<!-- PRODUCT 1 -->
+
+<div class="product-card" data-category="pain">
+
+<img src="images/products/product1.png" alt="">
+
+<h3>Pain Relief Oil</h3>
+
+<p>₹299</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+
+
+<!-- PRODUCT 2 -->
+
+<div class="product-card" data-category="pain">
+
+<img src="images/products/product2.png" alt="">
+
+<h3>Joint Relief Spray</h3>
+
+<p>₹349</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+
+
+<!-- PRODUCT 3 -->
+
+<div class="product-card" data-category="vitamin">
+
+<img src="images/products/product3.png" alt="">
+
+<h3>Vitamin C Tablets</h3>
+
+<p>₹499</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+
+
+<!-- PRODUCT 4 -->
+
+<div class="product-card" data-category="vitamin">
+
+<img src="images/products/product4.png" alt="">
+
+<h3>Multivitamin Capsules</h3>
+
+<p>₹699</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+
+
+<!-- PRODUCT 5 -->
+
+<div class="product-card" data-category="herbal">
+
+<img src="images/products/product5.png" alt="">
+
+<h3>Herbal Immunity Booster</h3>
+
+<p>₹399</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+
+
+<!-- PRODUCT 6 -->
+
+<div class="product-card" data-category="skin">
+
+<img src="images/products/product6.png" alt="">
+
+<h3>Aloe Vera Gel</h3>
+
+<p>₹249</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+<!-- PRODUCT 7 -->
+
+<div class="product-card" data-category="pain">
+
+    <span class="badge">Best Seller</span>
+
+    <span class="wishlist">♡</span>
+
+    <img src="images/products/product7.png" alt="Muscle Relief Gel">
+
+    <div class="rating">
+        ★★★★★
+    </div>
+
+    <h3>Muscle Relief Gel</h3>
+
+    <p class="price">
+        <span class="old-price">₹399</span>
+        ₹329
+    </p>
+
+    <div class="card-buttons">
+        <button>Add to Cart</button>
+        <a href="product.html">View Details</a>
+    </div>
+
+</div>
+
+
+<!-- PRODUCT 8 -->
+
+<div class="product-card" data-category="pain">
+
+    <span class="badge sale">20% OFF</span>
+
+    <span class="wishlist">♡</span>
+
+    <img src="images/products/product8.png" alt="Pain Relief Patch">
+
+    <div class="rating">
+        ★★★★☆
+    </div>
+
+    <h3>Pain Relief Patch</h3>
+
+    <p class="price">
+        <span class="old-price">₹250</span>
+        ₹199
+    </p>
+
+    <div class="card-buttons">
+        <button>Add to Cart</button>
+        <a href="product.html">View Details</a>
+    </div>
+
+</div>
+
+
+<!-- PRODUCT 9 -->
+
+<div class="product-card" data-category="vitamin">
+
+    <span class="badge">New</span>
+
+    <span class="wishlist">♡</span>
+
+    <img src="images/products/product9.png" alt="Vitamin D3">
+
+    <div class="rating">
+        ★★★★★
+    </div>
+
+    <h3>Vitamin D3 Tablets</h3>
+
+    <p class="price">
+        ₹549
+    </p>
+
+    <div class="card-buttons">
+        <button>Add to Cart</button>
+        <a href="product.html">View Details</a>
+    </div>
+
+</div>
+
+
+<!-- PRODUCT 10 -->
+
+<div class="product-card" data-category="herbal">
+
+    <span class="wishlist">♡</span>
+
+    <img src="images/products/product10.png" alt="Ashwagandha">
+
+    <div class="rating">
+        ★★★★★
+    </div>
+
+    <h3>Ashwagandha Capsules</h3>
+
+    <p class="price">
+        ₹499
+    </p>
+
+    <div class="card-buttons">
+        <button>Add to Cart</button>
+        <a href="product.html">View Details</a>
+    </div>
+
+</div>
+
+
+<!-- PRODUCT 11 -->
+
+<div class="product-card" data-category="skin">
+
+    <span class="badge sale">15% OFF</span>
+
+    <span class="wishlist">♡</span>
+
+    <img src="images/products/product11.png" alt="Face Wash">
+
+    <div class="rating">
+        ★★★★☆
+    </div>
+
+    <h3>Herbal Face Wash</h3>
+
+    <p class="price">
+        <span class="old-price">₹299</span>
+        ₹249
+    </p>
+
+    <div class="card-buttons">
+        <button>Add to Cart</button>
+        <a href="product.html">View Details</a>
+    </div>
+
+</div>
+
+
+<!-- PRODUCT 12 -->
+
+<div class="product-card" data-category="skin">
+
+    <span class="badge">Popular</span>
+
+    <span class="wishlist">♡</span>
+
+    <img src="images/products/product12.png" alt="Moisturizer">
+
+    <div class="rating">
+        ★★★★★
+    </div>
+
+    <h3>Daily Moisturizer</h3>
+
+    <p class="price">
+        ₹379
+    </p>
+
+    <div class="card-buttons">
+        <button>Add to Cart</button>
+        <a href="product.html">View Details</a>
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<h3>MediCare</h3>
+
+<p>
+
+Helping families stay healthy every day.
+
+</p>
+
+<p>
+
+© 2026 MediCare. All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script src="js/products.js"></script>
+
+<script src="js/main.js"></script>
+
+</body>
+
+</html>

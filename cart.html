@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | MediCare</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <div class="logo">
+
+        MediCare
+
+    </div>
+
+    <nav class="navbar">
+
+        <a href="index.html">Home</a>
+
+        <a href="products.html">Products</a>
+
+        <a href="about.html">About</a>
+
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+    <div class="header-icons">
+
+        <button class="search-btn">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+        </button>
+
+        <button class="cart-btn">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <span>0</span>
+
+        </button>
+
+        <button class="menu-btn">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+    </div>
+
+</header>
+
+<!-- ================= PAGE BANNER ================= -->
+
+<section class="page-banner">
+
+    <h1>Shopping Cart</h1>
+
+    <p>
+
+        Review your selected healthcare products before checkout.
+
+    </p>
+
+</section>
+
+<!-- ================= CART SECTION ================= -->
+
+<section class="cart-page">
+
+    <div class="cart-left">
+
+        <h2>
+
+            Cart Items
+
+        </h2>
+
+        <div id="cartItems">
+
+            <!-- cart.js will generate items here -->
+
+        </div>
+
+    </div>
+
+    <div class="cart-right">
+
+        <div class="cart-summary">
+
+            <h2>
+
+                Order Summary
+
+            </h2>
+
+            <div class="summary-row">
+
+                <span>
+
+                    Subtotal
+
+                </span>
+
+                <span id="cartSubtotal">
+
+                    ₹0
+
+                </span>
+
+            </div>
+
+            <div class="summary-row">
+
+                <span>
+
+                    Shipping
+
+                </span>
+
+                <span>
+
+                    Free
+
+                </span>
+
+            </div>
+
+            <div class="summary-row">
+
+                <span>
+
+                    GST
+
+                </span>
+
+                <span id="cartGST">
+
+                    ₹0
+
+                </span>
+
+            </div>
+
+            <hr>
+
+            <div class="summary-total">
+
+                <span>
+
+                    Total
+
+                </span>
+
+                <span id="cartTotal">
+
+                    ₹0
+
+                </span>
+
+            </div>
+
+            <button id="checkoutBtn" class="checkout-btn">
+
+                Proceed To Checkout
+
+            </button>
+
+            <button id="clearCartBtn" class="clear-cart-btn">
+
+                Clear Cart
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= RECOMMENDED PRODUCTS ================= -->
+
+<section class="related-products">
+
+    <div class="section-title">
+
+        <h2>You May Also Like</h2>
+
+        <p>Complete your healthcare essentials with these products.</p>
+
+    </div>
+
+    <div class="related-grid">
+
+        <div class="product-card">
+
+            <img src="images/products/product1.webp" alt="Pain Relief Oil">
+
+            <h3>Pain Relief Oil</h3>
+
+            <p>₹299</p>
+
+            <a href="product.html?id=1" class="details-btn">
+                View Details
+            </a>
+
+        </div>
+
+        <div class="product-card">
+
+            <img src="images/products/product3.webp" alt="Vitamin C Tablets">
+
+            <h3>Vitamin C Tablets</h3>
+
+            <p>₹499</p>
+
+            <a href="product.html?id=3" class="details-btn">
+                View Details
+            </a>
+
+        </div>
+
+        <div class="product-card">
+
+            <img src="images/products/product5.webp" alt="Herbal Immunity Booster">
+
+            <h3>Herbal Immunity Booster</h3>
+
+            <p>₹399</p>
+
+            <a href="product.html?id=5" class="details-btn">
+                View Details
+            </a>
+
+        </div>
+
+        <div class="product-card">
+
+            <img src="images/products/product8.webp" alt="Pain Relief Patch">
+
+            <h3>Pain Relief Patch</h3>
+
+            <p>₹249</p>
+
+            <a href="product.html?id=8" class="details-btn">
+                View Details
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="newsletter">
+
+    <h2>Stay Updated</h2>
+
+    <p>
+
+        Subscribe to receive exclusive discounts and healthcare tips.
+
+    </p>
+
+    <input
+        type="email"
+        placeholder="Enter your email">
+
+    <button>
+
+        Subscribe
+
+    </button>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div>
+
+            <h3>MediCare</h3>
+
+            <p>
+
+                Your trusted online healthcare partner for medicines,
+                wellness products and medical essentials.
+
+            </p>
+
+        </div>
+
+        <div>
+
+            <h4>Quick Links</h4>
+
+            <a href="index.html">Home</a><br>
+
+            <a href="products.html">Products</a><br>
+
+            <a href="about.html">About</a><br>
+
+            <a href="contact.html">Contact</a><br>
+
+            <a href="faq.html">FAQ</a>
+
+        </div>
+
+        <div>
+
+            <h4>Customer Support</h4>
+
+            <p>Email : support@medicare.com</p>
+
+            <p>Phone : +91 98765 43210</p>
+
+            <p>Mon - Sat : 9:00 AM - 8:00 PM</p>
+
+        </div>
+
+        <div>
+
+            <h4>Follow Us</h4>
+
+            <div class="social-icons">
+
+                <i class="fab fa-facebook-f"></i>
+
+                <i class="fab fa-instagram"></i>
+
+                <i class="fab fa-x-twitter"></i>
+
+                <i class="fab fa-linkedin-in"></i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+
+        © 2026 MediCare. All Rights Reserved.
+
+    </p>
+
+</footer>
+
+<script src="js/main.js"></script>
+
+<script src="js/cart.js"></script>
+
+</body>
+
+</html>
